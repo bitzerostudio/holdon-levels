@@ -1,0 +1,16 @@
+{
+  "formatVersion": 1, "packId": "test", "id": "test-06", "name": "Test 6",
+  "spawn": { "x": -5, "y": 12 },
+  "exit": { "x": 25, "y": 8, "r": 2.6 },
+  "bounds": { "left": -14, "right": 39, "bottom": -40, "top": 50 },
+  "mechanisms": [
+    { "type": "platform", "id": "frame", "x": -8.4, "y": 2, "rot": 90, "w": 22 },
+    { "type": "ramp", "x": -2, "y": 5, "rot": -30, "w": 12 },
+    { "type": "rotor", "id": "spinner", "x": 9, "y": -4, "w": 12, "arms": 2,
+      "active": { "speed": -150 } },
+    { "type": "spring", "id": "launcher", "x": 25, "y": -14, "w": 7, "extend": 3, "speed": 50 },
+    { "type": "platform", "x": 20.6, "y": -11, "rot": 90, "w": 7 },
+    { "type": "platform", "x": 29.4, "y": -11, "rot": 90, "w": 7 },
+    { "type": "hazard", "id": "pit", "x": 8, "y": -22, "w": 30 }
+  ]
+}

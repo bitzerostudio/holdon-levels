@@ -1,0 +1,21 @@
+{
+  "formatVersion": 1,
+  "packId": "test",
+  "id": "test-10",
+  "name": "Test 10",
+  "spawn": {"x": -4, "y": -4},
+  "exit": {"x": 28, "y": -0.4, "r": 2.6},
+  "bounds": {"left": -14, "right": 39, "bottom": -40, "top": 50},
+  "solution": [[0.12, 0.4], [0.8, 1.18]],
+  "mechanisms": [
+    {"type": "platform", "x": -8.4, "y": -4, "rot": 90, "w": 10},
+    {"type": "spring", "id": "padA", "x": -4, "y": -8.6, "rot": -32, "w": 6, "material": "dead", "extend": 2.5, "speed": 36},
+    {"type": "platform", "x": 0.5, "y": -8, "rot": 90, "w": 4},
+    {"type": "spring", "id": "padB", "x": 12.6, "y": -8.6, "rot": -32, "w": 7, "material": "dead", "extend": 2.5, "speed": 40},
+    {"type": "platform", "x": 8.2, "y": -7, "rot": 90, "w": 6},
+    {"type": "platform", "x": 17.5, "y": -8, "rot": 90, "w": 4},
+    {"type": "platform", "id": "perch", "x": 28, "y": -4, "w": 8},
+    {"type": "platform", "x": 32.4, "y": -1, "rot": 90, "w": 7},
+    {"type": "hazard", "id": "pit", "x": 12, "y": -16, "w": 40}
+  ]
+}

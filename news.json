@@ -1,0 +1,13 @@
+{
+  "formatVersion": 1,
+  "announcements": [
+    {
+      "id": "test-1",
+      "title": "Test message",
+      "text": "This is a test message from BitZero Studio. 10 test levels and a Test Skin were added.",
+      "until": "2026-12-31",
+      "button": "Instagram",
+      "link": "https://www.instagram.com/bitzero.studio/"
+    }
+  ]
+}

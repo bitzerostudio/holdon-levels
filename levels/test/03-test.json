@@ -1,0 +1,21 @@
+{
+  "formatVersion": 1,
+  "packId": "test",
+  "id": "test-03",
+  "name": "Test 3",
+  "spawn": {"x": -7, "y": 12},
+  "exit": {"x": 25.6, "y": -6.25, "r": 2.4},
+  "bounds": {"left": -14, "right": 39, "bottom": -40, "top": 50},
+  "solution": [[2.49, 4.68]],
+  "mechanisms": [
+    {"type": "ramp", "x": -3.23, "y": 2.19, "rot": -40, "w": 15.4},
+    {"type": "mover", "id": "lift", "x": 8, "y": -8, "rot": -6, "w": 10, "speed": 12, "to": {"x": 8, "y": 7}},
+    {"type": "platform", "id": "shaft", "x": 13.6, "y": -5.5, "rot": 90, "w": 23},
+    {"type": "platform", "id": "ledge", "x": 18.2, "y": 5.7, "rot": -4, "w": 9},
+    {"type": "flipper", "id": "trapdoor", "x": 25.8, "y": 5.4, "w": 7, "pivot": -1, "passive": {"angle": -90}, "active": {"angle": 0}},
+    {"type": "platform", "id": "end", "x": 29.9, "y": 1.5, "rot": 90, "w": 22},
+    {"type": "platform", "id": "cup", "x": 25.4, "y": -9.6, "w": 9.4},
+    {"type": "platform", "x": 20.6, "y": -7.4, "rot": 90, "w": 5.6},
+    {"type": "hazard", "id": "pit", "x": 8, "y": -17, "w": 12}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "skins": [
+    {
+      "id": "test-skin",
+      "name": "Test Skin",
+      "body": "#7FD1B9",
+      "pattern": "stars",
+      "patternColor": "#FFFFFF",
+      "eyes": "hearts",
+      "hat": "crown",
+      "hatColor": "#E0A53A",
+      "trail": "confetti"
+    }
+  ],
+  "milestones": [
+    {
+      "level": 3,
+      "skin": "test-skin"
+    }
+  ]
+}
