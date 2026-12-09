@@ -1,32 +1,7 @@
 {
-    "formatVersion":  1,
-    "revision":  2,
-    "packs":  [
-                  {
-                      "id":  "test",
-                      "minGame":  0,
-                      "files":  [
-                                    "pack.json",
-                                    "01-test.json",
-                                    "02-test.json",
-                                    "03-test.json",
-                                    "04-test.json",
-                                    "05-test.json",
-                                    "06-test.json",
-                                    "07-test.json",
-                                    "08-test.json",
-                                    "09-test.json",
-                                    "10-test.json"
-                                ]
-                  }
-              ],
-    "skins":  [
-                  {
-                      "file":  "test.json",
-                      "minGame":  0
-                  }
-              ],
-    "fixes":  [
-
-              ]
+    "formatVersion": 1,
+    "revision": 3,
+    "packs": [],
+    "skins": [],
+    "fixes": []
 }
