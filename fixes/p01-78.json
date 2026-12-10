@@ -1,0 +1,21 @@
+{
+  "formatVersion": 1,
+  "packId": "p01",
+  "id": "p01-78",
+  "name": "Eye of the Needle",
+  "spawn": {"x": -5.6, "y": -9.4},
+  "exit": {"x": 29, "y": -11.6, "r": 2.4},
+  "bounds": {"left": -14, "right": 39, "bottom": -45, "top": 50},
+  "solution": [[1.042, 1.125]],
+  "mechanisms": [
+    {"type": "spring", "id": "cannon", "x": -7.4, "y": -9.4, "rot": -55, "w": 3, "extend": 2.5, "speed": 52},
+    {"type": "platform", "x": -4.6, "y": -11.4, "rot": 10, "w": 6},
+    {"type": "mover", "id": "wallA1", "x": 8, "y": 0, "rot": 90, "w": 12, "loop": true, "hazard": true, "speed": 3, "phase": 0, "to": {"x": 8, "y": 9}},
+    {"type": "mover", "id": "wallA2", "x": 8, "y": -18, "rot": 90, "w": 12, "loop": true, "hazard": true, "speed": 3, "phase": 0, "to": {"x": 8, "y": -9}},
+    {"type": "mover", "id": "wallB1", "x": 18, "y": -2, "rot": 90, "w": 12, "loop": true, "hazard": true, "speed": 4.2, "phase": 0.35, "to": {"x": 18, "y": 8}},
+    {"type": "mover", "id": "wallB2", "x": 18, "y": -20, "rot": 90, "w": 12, "loop": true, "hazard": true, "speed": 4.2, "phase": 0.35, "to": {"x": 18, "y": -10}},
+    {"type": "hazard", "id": "pit", "x": 12.5, "y": -27.2, "w": 50},
+    {"type": "platform", "id": "cup", "x": 29, "y": -15, "w": 8},
+    {"type": "platform", "x": 33.5, "y": -10.5, "rot": 90, "w": 10.5}
+  ]
+}
