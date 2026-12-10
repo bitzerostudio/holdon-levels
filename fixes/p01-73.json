@@ -1,0 +1,19 @@
+{
+  "formatVersion": 1,
+  "packId": "p01",
+  "id": "p01-73",
+  "name": "Bank Shot",
+  "spawn": {"x": -3, "y": -8.2},
+  "exit": {"x": 28.5, "y": 1.4, "r": 2.4},
+  "bounds": {"left": -14, "right": 39, "bottom": -45, "top": 50},
+  "solution": [[0.892, 1.408]],
+  "mechanisms": [
+    {"type": "flipper", "id": "flick", "x": -5.4, "y": -8.19, "rot": -40, "w": 8, "pivot": -1, "power": 1.85, "passive": {"angle": -40}, "active": {"angle": -10}},
+    {"type": "platform", "x": -0.92, "y": -10.4, "rot": 90, "w": 3},
+    {"type": "mover", "id": "defender", "x": 12, "y": 14, "rot": 90, "w": 7, "loop": true, "hazard": true, "speed": 10, "phase": 0, "to": {"x": 12, "y": -2}},
+    {"type": "mover", "id": "bird", "x": 17, "y": 10, "w": 3, "loop": true, "hazard": true, "speed": 5, "phase": 0, "to": {"x": 29, "y": 10}},
+    {"type": "platform", "x": 28.5, "y": -2, "w": 7},
+    {"type": "platform", "id": "backboard", "x": 33, "y": 6, "rot": 90, "w": 18, "material": "dead"},
+    {"type": "hazard", "id": "pit", "x": 12.5, "y": -22, "w": 50}
+  ]
+}
