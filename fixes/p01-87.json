@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "packId": "p01",
+  "id": "p01-87",
+  "name": "Domino",
+  "spawn": {"x": 19, "y": -6.8},
+  "exit": {"x": 29, "y": 3.4, "r": 2.4},
+  "bounds": {"left": -14, "right": 39, "bottom": -45, "top": 50},
+  "solution": [[2.67, 3.48]],
+  "mechanisms": [
+    {"type": "plank", "x": 6, "y": -1.7, "rot": 90, "w": 9.2, "id": "tower", "pivot": -1, "min": -40, "max": 90, "mass": 5},
+    {"type": "spring", "x": 3.0, "y": -0.5, "rot": -90, "w": 2.4, "id": "pusher", "extend": 2, "speed": 12},
+    {"type": "plank", "x": 16.5, "y": -8.5, "rot": -17, "w": 11, "id": "seesaw", "pivot": -0.2, "min": -17, "max": 22, "mass": 0.4},
+    {"type": "platform", "x": 15.5, "y": -11, "rot": 90, "w": 3},
+    {"type": "platform", "x": 22.6, "y": -10, "rot": 90, "w": 3},
+    {"type": "mover", "x": 14, "y": 6, "rot": 0, "w": 3, "id": "bird", "loop": true, "hazard": true, "speed": 7, "phase": 0.0, "to": {"x": 24, "y": 6}},
+    {"type": "hazard", "x": 12.5, "y": -22, "rot": 0, "w": 50, "id": "pit"},
+    {"type": "platform", "x": 29, "y": 0, "rot": 0, "w": 7, "id": "cup"},
+    {"type": "platform", "x": 25.2, "y": 0.7, "rot": 90, "w": 2},
+    {"type": "platform", "x": 32.8, "y": 8, "rot": 90, "w": 17, "id": "backboard", "material": "dead"}
+  ]
+}
