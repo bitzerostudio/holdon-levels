@@ -1,6 +1,6 @@
 {
     "formatVersion": 1,
-    "revision": 7,
+    "revision": 8,
     "packs": [],
     "skins": [],
     "fixes": [
@@ -16,6 +16,11 @@
         },
         {
             "file": "p01-87.json",
+            "minGame": 0,
+            "maxGame": 6
+        },
+        {
+            "file": "p01-61.json",
             "minGame": 0,
             "maxGame": 6
         }
