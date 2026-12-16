@@ -1,0 +1,19 @@
+{
+  "formatVersion": 1,
+  "packId": "p01",
+  "id": "p01-68",
+  "name": "Escape Pod",
+  "spawn": {"x": -4, "y": -6},
+  "exit": {"x": 26, "y": 0.4, "r": 2.4},
+  "bounds": {"left": -14, "right": 39, "bottom": -45, "top": 50},
+  "solution": [[2.64, 4.21]],
+  "mechanisms": [
+    {"type": "mover", "x": -4, "y": -10, "rot": 0, "w": 5, "id": "pod", "loop": true, "speed": 6, "lip": 2.0, "material": "dead", "to": {"x": 20, "y": -10}},
+    {"type": "spring", "x": -4, "y": -8.655, "rot": -14, "w": 2.4, "id": "pad", "on": "pod", "extend": 3, "speed": 40},
+    {"type": "platform", "x": 26, "y": -3, "rot": 0, "w": 8},
+    {"type": "platform", "x": 30.3, "y": -0.5, "rot": 90, "w": 5},
+    {"type": "mover", "x": 8, "y": -4.2, "rot": 0, "w": 3, "id": "bird", "loop": true, "hazard": true, "speed": 7, "phase": 0, "to": {"x": 24, "y": -4.2}},
+    {"type": "mover", "x": 26, "y": 12, "rot": 90, "w": 4, "id": "crusher", "loop": true, "hazard": true, "speed": 6, "phase": 0.3, "to": {"x": 26, "y": 2}},
+    {"type": "hazard", "x": 12.5, "y": -22, "rot": 0, "w": 50, "id": "pit"}
+  ]
+}
