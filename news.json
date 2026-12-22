@@ -1,0 +1,19 @@
+{
+  "formatVersion": 1,
+  "update": {
+    "latest": 7,
+    "title": "Hold On! 1.1 is out",
+    "text": "Survival Mode is here with 6 animated skins, safe checkpoints every 10 levels, smoother animations, and your beta fixes!",
+    "everyDays": 2
+  },
+  "announcements": [
+    {
+      "id": "v1.1-welcome",
+      "title": "Welcome to 1.1!",
+      "text": "Survival Mode unlocks after level 30 with 6 animated skins, and every 10th level is now a safe checkpoint. Thanks for playing!",
+      "until": "2027-01-31",
+      "minGame": 7,
+      "maxGame": 99
+    }
+  ]
+}
